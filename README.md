@@ -61,7 +61,7 @@ flowchart LR
 
 Built by a team of four, including Haneen Ahmed Qandil.
 
-**Haneen's part:** the project documentation, including the explanation of how the two services work.
+**Haneen's part:** worked on the React chat screen and the Node.js chat endpoint, and on the Python service behind the answers and registration, including loading the university's information and building the FAISS index. Also prepared the project documentation.
 
 ## Contact
 
